@@ -1,0 +1,28 @@
+/* Christmas theme. Pure CSS + local SVG (server CSP allows only 'self'). Remove this file's <link> in index.html to revert. */
+
+/* Lobby/login stage background (the JS sets an inline image; !important overrides it) */
+.m83-world-background{background-image:url("./christmas_bg.svg")!important;background-size:cover!important;background-position:center!important}
+
+/* Screens that draw the old background as an <img>: swap it (Chromium/Edge support content:url on img) */
+img[src*="lobby_background_"]{content:url("./christmas_bg.svg");object-fit:cover}
+/* Login screen: hide the arena platform art so the Christmas scene shows fully */
+.m8-shell[data-screen="login"] .m8-content>.m8-art{display:none}
+
+/* Letterbox area around the 1000x600 stage */
+.m8-shell{background:linear-gradient(180deg,#050b1f,#11284a 60%,#2a4d72)}
+
+/* Falling snow over the stage background (two layers, different speeds) */
+.m83-world-background::before,.m83-world-background::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    radial-gradient(3px 3px at 20px 30px,#fff,transparent),
+    radial-gradient(2px 2px at 90px 120px,#fff,transparent),
+    radial-gradient(3px 3px at 160px 60px,#ffffffd0,transparent),
+    radial-gradient(2px 2px at 60px 170px,#fff,transparent),
+    radial-gradient(4px 4px at 130px 190px,#ffffffb0,transparent);
+  background-size:200px 200px;
+  animation:xmas-snow 12s linear infinite;
+}
+.m83-world-background::after{background-size:320px 320px;opacity:.55;filter:blur(1px);animation-duration:22s}
+@keyframes xmas-snow{from{background-position:0 0}to{background-position:60px 600px}}
+@media (prefers-reduced-motion:reduce){.m83-world-background::before,.m83-world-background::after{animation:none}}

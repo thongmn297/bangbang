@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#040a1c"/>
+      <stop offset=".5" stop-color="#10264a"/>
+      <stop offset="1" stop-color="#2c5278"/>
+    </linearGradient>
+    <radialGradient id="moonGlow">
+      <stop offset="0" stop-color="#fff8d8" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff8d8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora" cx=".5" cy="0" r=".8">
+      <stop offset="0" stop-color="#3ee6b0" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#3ee6b0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora2" cx=".2" cy="0" r=".7">
+      <stop offset="0" stop-color="#b266ff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#b266ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c3d8ef"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9cfe8"/>
+      <stop offset="1" stop-color="#8fb0d4"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffe9a0" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed">
+      <stop offset="0" stop-color="#ff6b6b" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff6b6b" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="crescent" maskUnits="userSpaceOnUse" x="700" y="0" width="260" height="200">
+      <rect x="700" y="0" width="260" height="200" fill="#fff"/>
+      <circle cx="852" cy="84" r="40" fill="#000"/>
+    </mask>
+
+    <!-- small pine -->
+    <g id="tree">
+      <rect x="-5" y="0" width="10" height="16" fill="#4a2c18"/>
+      <path d="M0-90 L-28-40 H-14 L-40 0 H40 L14-40 H28 Z" fill="#0f4a33"/>
+      <path d="M0-90 L-12-68 H12 Z M-28-40 H-14 L-20-34 Z M28-40 H14 L20-34 Z M-40 0 H-22 L-32-6 Z M40 0 H22 L32-6 Z" fill="#fff" opacity=".9"/>
+    </g>
+
+    <!-- bulb colours -->
+    <g id="bulbR"><circle r="9" fill="url(#glowRed)"/><circle r="3.2" fill="#ff4d4d"/></g>
+    <g id="bulbY"><circle r="9" fill="url(#glow)"/><circle r="3.2" fill="#ffd54a"/></g>
+    <g id="bulbB"><circle r="9" fill="#4fc3f7" opacity=".45"/><circle r="3.2" fill="#4fc3f7"/></g>
+    <g id="bulbG"><circle r="9" fill="#6cf29b" opacity=".4"/><circle r="3.2" fill="#6cf29b"/></g>
+
+    <!-- gift box -->
+    <g id="gift">
+      <rect x="-20" y="-24" width="40" height="24" rx="2"/>
+      <rect x="-3.5" y="-24" width="7" height="24" fill="#ffd54a"/>
+      <path d="M0-24 C-14-42 -22-24 0-24 C22-24 14-42 0-24Z" fill="#ffd54a"/>
+    </g>
+
+    <!-- candy cane -->
+    <g id="cane">
+      <path d="M0 0 V-36 a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 0 V-36 a9 9 0 0 1 18 0" fill="none" stroke="#e5484d" stroke-width="6" stroke-linecap="round" stroke-dasharray="5 7"/>
+    </g>
+
+    <!-- wreath -->
+    <g id="wreath">
+      <circle r="13" fill="none" stroke="#1d7a4a" stroke-width="7"/>
+      <circle r="13" fill="none" stroke="#2fa866" stroke-width="3" stroke-dasharray="4 5"/>
+      <circle cx="-7" cy="-10" r="2" fill="#e5484d"/><circle cx="8" cy="-8" r="2" fill="#e5484d"/><circle cx="10" cy="7" r="2" fill="#e5484d"/>
+      <path d="M0 12 l-8 10 7-3 1 8 1-8 7 3z" fill="#e5484d"/>
+    </g>
+
+    <!-- hanging star ornament -->
+    <g id="starOrn">
+      <path d="M0 0 l5 11 12 1.5 -9 8 2.5 12 -10.5-6 -10.5 6 2.5-12 -9-8 12-1.5z" fill="#ffd54a"/>
+      <path d="M0 0 l5 11 12 1.5 -9 8 2.5 12 -10.5-6 z" fill="#fff" opacity=".28"/>
+    </g>
+
+    <!-- lamp post -->
+    <g id="lamp">
+      <rect x="-3" y="-90" width="6" height="90" fill="#2a2f3a"/>
+      <rect x="-10" y="-102" width="20" height="14" rx="3" fill="#2a2f3a"/>
+      <circle cy="-95" r="24" fill="url(#glow)"/>
+      <rect x="-6" y="-99" width="12" height="9" fill="#ffe9a0"/>
+      <use href="#wreath" transform="translate(0 -66) scale(.6)"/>
+      <path d="M-12-102 h24 l-4-7 h-16z" fill="#fff"/>
+    </g>
+
+    <!-- big decorated tree (garland + lights + gifts) -->
+    <g id="bigtree">
+      <circle cy="-110" r="130" fill="url(#glow)" opacity=".18"/>
+      <rect x="-9" y="0" width="18" height="26" fill="#5a331b"/>
+      <path d="M0-200 L-50-120 H-26 L-72-50 H-40 L-95 0 H95 L40-50 H72 L26-120 H50 Z" fill="#14603f"/>
+      <path d="M0-200 L-50-120 H-26 L-72-50 H-40 L-95 0 H0 Z" fill="#0c4a31" opacity=".55"/>
+      <path d="M0-200 L-16-175 H16 Z M-50-120 H-26 L-36-112 Z M50-120 H26 L36-112 Z M-72-50 H-40 L-55-42 Z M72-50 H40 L55-42 Z" fill="#fff" opacity=".9"/>
+      <path d="M-40-130 Q0-110 38-140 M-62-62 Q0-30 60-75 M-80-12 Q0 10 82-22" stroke="#f5c542" stroke-width="3" fill="none"/>
+      <path d="M-30-165 Q0-150 28-170" stroke="#e5484d" stroke-width="3" fill="none"/>
+      <g fill="#e5484d"><circle cx="-30" cy="-118" r="6"/><circle cx="22" cy="-88" r="6"/><circle cx="-45" cy="-40" r="7"/><circle cx="50" cy="-20" r="7"/><circle cx="0" cy="-160" r="5"/></g>
+      <g fill="#4fc3f7"><circle cx="10" cy="-150" r="5"/><circle cx="-12" cy="-65" r="6"/><circle cx="30" cy="-52" r="6"/><circle cx="-60" cy="-8" r="6"/></g>
+      <g fill="#ffd54a"><circle cx="-18" cy="-92" r="4"/><circle cx="40" cy="-110" r="4"/><circle cx="-70" cy="-22" r="4"/><circle cx="70" cy="-34" r="4"/></g>
+      <g>
+        <use href="#bulbY" x="-24" y="-140"/><use href="#bulbR" x="30" y="-128"/><use href="#bulbB" x="-38" y="-78"/>
+        <use href="#bulbG" x="48" y="-70"/><use href="#bulbY" x="-20" y="-24"/><use href="#bulbR" x="26" y="-14"/>
+      </g>
+      <circle cy="-216" r="34" fill="url(#glow)"/>
+      <path d="M0-228 l7 15 h16 l-13 10 5 16 -15-10 -15 10 5-16 -13-10 h16 z" fill="#ffd54a"/>
+    </g>
+  </defs>
+
+  <!-- ============ SKY ============ -->
+  <rect width="1000" height="600" fill="url(#sky)"/>
+  <ellipse cx="500" cy="0" rx="700" ry="260" fill="url(#aurora)"/>
+  <ellipse cx="150" cy="20" rx="420" ry="190" fill="url(#aurora2)"/>
+
+  <!-- stars (twinkling) -->
+  <g fill="#fff">
+    <circle cx="60" cy="40" r="1.4"><animate attributeName="opacity" values="1;.3;1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="90" r="1"/>
+    <circle cx="220" cy="30" r="1.6"><animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="310" cy="120" r="1"/>
+    <circle cx="380" cy="55" r="1.3"><animate attributeName="opacity" values="1;.35;1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="20" r="1"/><circle cx="520" cy="100" r="1.5"/>
+    <circle cx="600" cy="45" r="1"><animate attributeName="opacity" values=".3;1;.3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="690" cy="130" r="1.2"/>
+    <circle cx="740" cy="25" r="1.6"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="150" r="1"/><circle cx="960" cy="60" r="1.4"/>
+    <circle cx="30" cy="170" r="1"/><circle cx="260" cy="190" r="1.2"/><circle cx="580" cy="180" r="1"/><circle cx="430" cy="160" r="1.3"/>
+  </g>
+  <!-- sparkle stars -->
+  <g fill="#fff6c8">
+    <path d="M110 70 l2 6 6 2 -6 2 -2 6 -2-6 -6-2 6-2z"/>
+    <path d="M470 70 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5-7 -7-2.5 7-2.5z"/>
+    <path d="M790 170 l2 6 6 2 -6 2 -2 6 -2-6 -6-2 6-2z"/>
+  </g>
+
+  <!-- crescent moon -->
+  <circle cx="830" cy="95" r="115" fill="url(#moonGlow)"/>
+  <circle cx="830" cy="95" r="44" fill="#fff6d5" mask="url(#crescent)"/>
+
+  <!-- Santa, sleigh and reindeer crossing the sky -->
+  <g transform="translate(800 78) scale(.58)" fill="#050d1c" stroke="#4a6ea8" stroke-width=".8" stroke-opacity=".7">
+    <!-- sparkle trail -->
+    <g fill="#ffe9a0" opacity=".85">
+      <circle cx="-70" cy="22" r="2.2"/><circle cx="-92" cy="26" r="1.7"/><circle cx="-112" cy="20" r="1.4"/><circle cx="-132" cy="28" r="1.1"/>
+      <circle cx="-80" cy="34" r="1.5"/><circle cx="-104" cy="38" r="1.2"/>
+    </g>
+    <!-- reindeer 1 -->
+    <g transform="translate(0 0)">
+      <path d="M10 28 q4-12 14-10 l12-2 q6-1 9 4 l7 2 -2 5 -8-1 -2 6 -3 12 h-4 l2-11 -8 1 -2 10 h-4 l1-11 -9-2z"/>
+      <path d="M52 16 l7-12 M56 14 l9-6 M52 16 l-3-9 M56 14 l3-9" stroke="#0a1830" stroke-width="2" fill="none"/>
+      <circle cx="62" cy="21" r="3" fill="#e5484d"/>
+    </g>
+    <!-- reindeer 2 -->
+    <g transform="translate(-62 6) scale(.92)">
+      <path d="M10 28 q4-12 14-10 l12-2 q6-1 9 4 l7 2 -2 5 -8-1 -2 6 -3 12 h-4 l2-11 -8 1 -2 10 h-4 l1-11 -9-2z"/>
+      <path d="M52 16 l7-12 M56 14 l9-6 M52 16 l-3-9 M56 14 l3-9" stroke="#0a1830" stroke-width="2" fill="none"/>
+    </g>
+    <!-- harness -->
+    <path d="M-20 34 Q40 8 110 26" stroke="#0a1830" stroke-width="1.6" fill="none"/>
+    <!-- sleigh -->
+    <g transform="translate(-130 8)">
+      <path d="M150 20 h52 q14 0 14 14 q-2 12 -16 12 h-50 z"/>
+      <path d="M140 48 q-4 10 6 10 h74" stroke="#0a1830" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path d="M156 46 v10 M200 46 v10" stroke="#0a1830" stroke-width="2.5"/>
+      <circle cx="176" cy="14" r="8"/>
+      <path d="M168 10 q8-14 16-2 l6-4 -4 10z"/>
+      <rect x="186" y="12" width="20" height="14" rx="3"/>
+    </g>
+  </g>
+
+  <!-- ============ STRING LIGHTS ACROSS THE TOP ============ -->
+  <path d="M0 8 Q120 44 250 14 T500 16 T750 14 T1000 10" fill="none" stroke="#1b2a1f" stroke-width="2"/>
+  <g>
+    <use href="#bulbR" x="30" y="24"/><use href="#bulbY" x="90" y="34"/><use href="#bulbB" x="150" y="37"/><use href="#bulbG" x="210" y="30"/>
+    <use href="#bulbR" x="270" y="20"><animate attributeName="opacity" values="1;.45;1" dur="1.8s" repeatCount="indefinite"/></use>
+    <use href="#bulbY" x="330" y="22"/><use href="#bulbB" x="390" y="30"><animate attributeName="opacity" values=".5;1;.5" dur="2.2s" repeatCount="indefinite"/></use>
+    <use href="#bulbG" x="450" y="32"/><use href="#bulbR" x="510" y="30"/><use href="#bulbY" x="570" y="25"/>
+    <use href="#bulbB" x="630" y="23"/><use href="#bulbG" x="690" y="27"><animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/></use>
+    <use href="#bulbR" x="750" y="28"/><use href="#bulbY" x="810" y="27"/><use href="#bulbB" x="870" y="24"/>
+    <use href="#bulbG" x="930" y="22"/><use href="#bulbR" x="975" y="20"/>
+  </g>
+  <!-- hanging ornaments -->
+  <g stroke="#cfd8e6" stroke-width="1">
+    <path d="M330 22 V70 M560 25 V96 M700 27 V82"/>
+  </g>
+  <use href="#starOrn" transform="translate(330 66) scale(.7)"/>
+  <use href="#starOrn" transform="translate(560 92) scale(.9)"/>
+  <circle cx="700" cy="92" r="9" fill="#e5484d"/><rect x="696" y="80" width="8" height="4" fill="#ffd54a"/><path d="M693 88 q7 -4 14 0" stroke="#fff" stroke-width="1.5" fill="none" opacity=".6"/>
+  
+
+  <!-- ============ DISTANT LAND ============ -->
+  <path d="M0 420 Q120 360 250 400 T520 390 T800 380 T1000 400 V600 H0 Z" fill="url(#hillFar)"/>
+  <!-- tiny village on the far hills -->
+  <g transform="translate(250 392)">
+    <g><rect x="-12" y="-14" width="24" height="14" fill="#5a3a2a"/><path d="M-15-14 L0-28 L15-14Z" fill="#fff"/><rect x="-4" y="-10" width="8" height="7" fill="#ffd36b"/></g>
+    <g transform="translate(34 4)"><rect x="-10" y="-12" width="20" height="12" fill="#6b4a38"/><path d="M-13-12 L0-24 L13-12Z" fill="#fff"/><rect x="-3" y="-8" width="6" height="6" fill="#ffd36b"/></g>
+  </g>
+  <g transform="translate(700 380)">
+    <g><rect x="-13" y="-15" width="26" height="15" fill="#5a3a2a"/><path d="M-16-15 L0-30 L16-15Z" fill="#fff"/><rect x="-4" y="-11" width="8" height="8" fill="#ffd36b"/></g>
+    <g transform="translate(-34 6)"><rect x="-9" y="-11" width="18" height="11" fill="#6b4a38"/><path d="M-12-11 L0-22 L12-11Z" fill="#fff"/><rect x="-3" y="-7" width="6" height="5" fill="#ffd36b"/></g>
+  </g>
+  <g>
+    <use href="#tree" transform="translate(70 415) scale(.6)"/>
+    <use href="#tree" transform="translate(120 405) scale(.75)"/>
+    <use href="#tree" transform="translate(330 400) scale(.55)"/>
+    <use href="#tree" transform="translate(610 392) scale(.65)"/>
+    <use href="#tree" transform="translate(660 398) scale(.5)"/>
+    <use href="#tree" transform="translate(905 400) scale(.7)"/>
+    <use href="#tree" transform="translate(955 410) scale(.55)"/>
+  </g>
+
+  <!-- ============ CABIN (smoke, wreath, lights) ============ -->
+  <g transform="translate(420 448)">
+    <g fill="#e8f0fb" opacity=".55">
+      <circle cx="33" cy="-128" r="6"/><circle cx="40" cy="-142" r="8"/><circle cx="50" cy="-158" r="10"/>
+    </g>
+    <rect x="-55" y="-50" width="110" height="60" fill="#6b3a1e"/>
+    <path d="M-70-48 L0-100 L70-48 Z" fill="#8a2a2a"/>
+    <path d="M-74-46 L0-104 L74-46 L66-40 L0-92 L-66-40 Z" fill="#fff"/>
+    <rect x="25" y="-112" width="16" height="30" fill="#5a2f18"/><rect x="22" y="-116" width="22" height="7" fill="#fff"/>
+    <rect x="-38" y="-35" width="26" height="22" fill="#ffcf5a"/><rect x="12" y="-35" width="26" height="22" fill="#ffcf5a"/>
+    <rect x="-44" y="-38" width="38" height="30" fill="url(#glow)" opacity=".55"/>
+    <path d="M-25-35 v22 M-38-24 h26 M25-35 v22 M12-24 h26" stroke="#6b3a1e" stroke-width="2"/>
+    <rect x="-10" y="-20" width="20" height="30" fill="#3d1f0e"/>
+    <use href="#wreath" transform="translate(0 -52) scale(.55)"/>
+    <path d="M-62-44 Q-30-30 0-44 T62-44" fill="none" stroke="#1b2a1f" stroke-width="1.5"/>
+    <use href="#bulbR" x="-50" y="-39"/><use href="#bulbY" x="-26" y="-37"/><use href="#bulbB" x="0" y="-42"/><use href="#bulbG" x="26" y="-37"/><use href="#bulbR" x="50" y="-39"/>
+  </g>
+
+  <!-- ============ FRONT SNOW GROUND ============ -->
+  <path d="M0 480 Q180 440 380 470 T760 465 T1000 455 V600 H0 Z" fill="url(#snow)"/>
+  <path d="M0 520 Q250 500 500 525 T1000 510 V600 H0 Z" fill="#ffffff" opacity=".55"/>
+
+  <!-- lamp posts framing the scene -->
+  <use href="#lamp" transform="translate(255 520)"/>
+  <use href="#lamp" transform="translate(745 515)"/>
+
+  <!-- ============ BIG TREES ============ -->
+  <use href="#bigtree" transform="translate(95 525)"/>
+  <use href="#bigtree" transform="translate(910 515) scale(.9)"/>
+  <use href="#tree" transform="translate(200 520)"/>
+  <use href="#tree" transform="translate(800 512) scale(1.1)"/>
+
+  <!-- gifts under left tree -->
+  <g transform="translate(150 548)">
+    <use href="#gift" fill="#e5484d"/>
+    <use href="#gift" transform="translate(46 4) scale(.85)" fill="#2f8fdd"/>
+    <use href="#gift" transform="translate(-44 6) scale(.75)" fill="#7a4bd1"/>
+    <use href="#gift" transform="translate(10 -20) scale(.6)" fill="#2fa866"/>
+  </g>
+  <!-- gifts under right tree -->
+  <g transform="translate(860 545)">
+    <use href="#gift" fill="#2fa866"/>
+    <use href="#gift" transform="translate(-44 5) scale(.8)" fill="#e5484d"/>
+    <use href="#gift" transform="translate(42 6) scale(.7)" fill="#2f8fdd"/>
+  </g>
+
+  <!-- candy canes -->
+  <use href="#cane" transform="translate(40 560)"/>
+  <use href="#cane" transform="translate(66 566) scale(.8)"/>
+  <use href="#cane" transform="translate(965 560)"/>
+  <use href="#cane" transform="translate(940 566) scale(.8)"/>
+
+  <!-- snowman -->
+  <g transform="translate(700 520)">
+    <circle r="32" fill="#fff"/><circle cy="-44" r="22" fill="#fff"/>
+    <circle cx="-7" cy="-48" r="2.5" fill="#222"/><circle cx="7" cy="-48" r="2.5" fill="#222"/>
+    <path d="M0-43 l16 4 -16 2 z" fill="#f08a24"/>
+    <path d="M-20-30 h40 v8 h-14 v14 h-8 v-14 h-18 z" fill="#d23a3a"/>
+    <rect x="-16" y="-80" width="32" height="18" fill="#222"/><rect x="-22" y="-64" width="44" height="5" fill="#222"/>
+    <rect x="-16" y="-68" width="32" height="5" fill="#e5484d"/>
+    <circle cy="-10" r="3" fill="#222"/><circle cy="4" r="3" fill="#222"/>
+    <path d="M-30-20 l-30-18 M30-20 l28-20" stroke="#5a331b" stroke-width="3"/>
+  </g>
+
+  <!-- foreground snow drifts -->
+  <path d="M0 585 Q200 560 420 582 T820 576 T1000 584 V600 H0 Z" fill="#fff"/>
+
+  <!-- holly corners -->
+  <g transform="translate(18 590)">
+    <path d="M0 0 q10-18 24-8 q-8 10 -24 8z M0 0 q16-4 24 10 q-14 0 -24-10z" fill="#1d7a4a"/>
+    <circle cx="6" cy="-2" r="3.2" fill="#e5484d"/><circle cx="12" cy="2" r="3.2" fill="#e5484d"/>
+  </g>
+  <g transform="translate(982 590) scale(-1 1)">
+    <path d="M0 0 q10-18 24-8 q-8 10 -24 8z M0 0 q16-4 24 10 q-14 0 -24-10z" fill="#1d7a4a"/>
+    <circle cx="6" cy="-2" r="3.2" fill="#e5484d"/><circle cx="12" cy="2" r="3.2" fill="#e5484d"/>
+  </g>
+  <!-- dải tuyết sát đáy: phần lộ ra dưới thanh công cụ luôn sạch -->
+  <rect x="0" y="588" width="1000" height="12" fill="#e9f1fa"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiODQwMGYwYi1hNmY4LTRiYjItYmRlZi1mZDQ5ZDE4MzZkZDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLHZ4UUW3ikv0rgz6DBIX6IAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3YTY1MGU3ZS01ZDMyLTRhMDEtYmU4Ni1kMDY1MGUyMzA1NjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorcManUyPXcAtADiYNJPXYgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLRiTtKPi7UkNIAATq6MqUMlHoVxXY23S1A5F9fpnMgekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAja3bvusd1XwpjWcSVfJWoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILWwmoTbNsc2bo5dBD5JuL/Sb9H9pq5vJeWo+zF0/yueZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUHnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI4NDAwZjBiLWE2ZjgtNGJiMi1iZGVmLWZkNDlkMTgzNmRkOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFhMTJkZGE0LTliM2YtNGI2YS04ZjdhLWM5NDAyYmNiY2U2M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAtGJO0o+LtSQ0gABOroypQyUehXFdjbdLUDkX1+mcyB6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggblz6O0B43PlLlZQBUg4JTlzkwHc4O1ouHN5XaUSl7COiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3k43UKKM3J1AUNZ4H9fAsRQHJVsJf22GPoQQMu0wz190Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPJvGJa5qasFRnkXFuJV1dt9VC+cQNIO3SgxEKvs3yO6QSNltFr6LNSw25/Q2Erly+BbN0cSdC9igk0xCxfjgvo=</c2pa:manifest></metadata></svg>
